@@ -1256,20 +1256,6 @@ window.MAVADO = {
             "url": "",
             "buttonLabel": "Assistir tierlist"
           }
-        },
-        {
-          "id": "runewords",
-          "type": "feature",
-          "title": "Runewords",
-          "icon": "assets/img/d4/runeword.webp",
-          "tileText": "Receitas de Runeword da Season 15.",
-          "eyebrow": "Season 15",
-          "heading": "Receitas de Runeword",
-          "desc": "Novas receitas escondidas do cubo: runewords, equipamentos, runas e miscelânea. A lista completa e atualizada fica no guia da Auscraft.",
-          "url": "https://d4.auscraft.games/s15/s15-secrets.html#new-hidden-cube-recipes-runeword-gear-runes-miscellaneous",
-          "urlLabel": "Ver lista completa",
-          "img": "assets/img/d4/runeword-recipe.webp",
-          "video": ""
         }
       ]
     },
