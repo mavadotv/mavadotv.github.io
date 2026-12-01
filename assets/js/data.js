@@ -1240,10 +1240,10 @@ window.MAVADO = {
             {
               "title": "Sorcerer",
               "img": "assets/img/d4/sorcerer.webp",
-              "url": "https://www.youtube.com/watch?v=o-ElB6WqaHU",
+              "url": "https://www.youtube.com/watch?v=pQI91e9qncg",
               "tag": "YouTube",
               "desc": "",
-              "subtitle": "Leveling em vídeo",
+              "subtitle": "Static Field",
               "badge": ""
             }
           ],
