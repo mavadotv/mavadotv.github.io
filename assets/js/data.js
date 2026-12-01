@@ -1250,9 +1250,9 @@ window.MAVADO = {
           "cta": {
             "show": true,
             "eyebrow": "Tierlist",
-            "title": "Qual classe upar primeiro?",
+            "title": "Tierlist das Classes",
             "desc": "Confira a tierlist de leveling em vídeo antes de escolher o seu personagem.",
-            "video": "yiHuHJ2FM_8",
+            "video": "EaTrCQ15_Ps",
             "url": "",
             "buttonLabel": "Assistir tierlist"
           }
