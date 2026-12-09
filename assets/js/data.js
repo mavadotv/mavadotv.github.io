@@ -160,7 +160,7 @@ window.MAVADO = {
           "title": "Builds",
           "icon": "assets/img/poe1/hub/builds.webp",
           "tileText": "Build do Mavado + builds por arquétipo.",
-          "intro": "League starters e builds de endgame dos melhores criadores de conteúdo. Clique na capa para assistir o guia sem sair do site.",
+          "intro": "League starters e builds de endgame dos melhores criadores de conteúdo.",
           "featured": {
             "show": true,
             "eyebrow": "Build do Mavado",
@@ -174,49 +174,49 @@ window.MAVADO = {
               "id": "melee",
               "label": "Melee",
               "img": "assets/img/poe1/cat/melee.webp",
-              "desc": "Corpo a corpo: league starters e builds de endgame.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "spell",
               "label": "Spell",
               "img": "assets/img/poe1/cat/spell.webp",
-              "desc": "Feitiços para limpar mapa e derreter bosses.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "mine",
               "label": "Mine",
               "img": "assets/img/poe1/cat/mine.webp",
-              "desc": "Minas: dano massivo detonado à distância.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "projectile",
               "label": "Projectile",
               "img": "assets/img/poe1/cat/projectile.webp",
-              "desc": "Ataques à distância e projéteis.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "minion",
               "label": "Minion",
               "img": "assets/img/poe1/cat/minion.webp",
-              "desc": "Deixe o exército fazer o trabalho.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "totem",
               "label": "Totem",
               "img": "assets/img/poe1/cat/totem.webp",
-              "desc": "Totens e ballistas para jogar com segurança.",
+              "desc": "",
               "warn": false
             },
             {
               "id": "lab",
               "label": "Laboratório",
               "img": "assets/img/poe1/cat/lab.webp",
-              "desc": "Builds diferentonas. Não é área para novatos — cuidado para não se decepcionar, exilado!",
+              "desc": "Não é área para novatos — cuidado para não se decepcionar, exilado!",
               "warn": true
             }
           ],
@@ -1263,11 +1263,194 @@ window.MAVADO = {
       "id": "poe2",
       "name": "Path of Exile 2",
       "short": "PoE 2",
-      "status": "soon",
-      "logo": "assets/img/games/poe2.webp",
+      "status": "live",
+      "logo": "assets/img/uploads/path-of-exile-2-logo-22a22c.webp",
       "tagline": "Builds, Atlas para starter e endgame e QoL.",
-      "about": "Em breve: builds de criadores de conteúdo, Atlas para o seu starter e endgame e QoL para quem joga Path of Exile 2.",
-      "sections": []
+      "about": "Conteúdo para ajudar no seu progresso durante a liga: builds de criadores de conteúdo, Atlas para starter e endgame e ferramentas de QoL.",
+      "sections": [
+        {
+          "type": "builds",
+          "title": "Builds",
+          "intro": "League starters e builds de endgame dos melhores criadores de conteúdo.",
+          "tileText": "Build do Mavado + builds por arquétipo.",
+          "icon": "assets/img/uploads/builds-icon-1c7a63.webp",
+          "featured": {
+            "show": true,
+            "eyebrow": "Build do Mavado",
+            "title": "Stormblast+StormBlast - Mercenary (Leveling)",
+            "subtitle": "A build atual do seu streamer favorito.",
+            "url": "https://mobalytics.gg/poe-2/builds/bigdaddys-auto-shock-witchhunter",
+            "urlLabel": "Mobalytics"
+          },
+          "categories": [
+            {
+              "id": "categoria",
+              "label": "Melee",
+              "img": "assets/img/uploads/melee-icon-da7774.webp",
+              "desc": "",
+              "warn": false
+            },
+            {
+              "id": "categoria-2",
+              "label": "Spell",
+              "img": "assets/img/uploads/spell-icon-52ea8f.webp",
+              "desc": "",
+              "warn": false
+            },
+            {
+              "id": "categoria-3",
+              "label": "Trap",
+              "img": "assets/img/uploads/trap-icon-8cec30.webp",
+              "desc": "",
+              "warn": false
+            },
+            {
+              "id": "categoria-4",
+              "label": "Projectile",
+              "img": "assets/img/uploads/projectile-icon-7c618e.webp",
+              "desc": "",
+              "warn": false
+            },
+            {
+              "id": "categoria-5",
+              "label": "Minion",
+              "img": "assets/img/uploads/minion-icon-5e1ff3.webp",
+              "desc": "",
+              "warn": false
+            },
+            {
+              "id": "categoria-6",
+              "label": "Totem",
+              "img": "assets/img/uploads/totem-icon-c7dfed.webp",
+              "desc": "",
+              "warn": false
+            }
+          ],
+          "items": [
+            {
+              "category": "categoria-2",
+              "title": "Essence Drain Contagion",
+              "subtitle": "Lich",
+              "author": "DEADRABB1T",
+              "authorUrl": "https://www.youtube.com/@DEADR4BB1T",
+              "video": "M1UwQt3jCCs",
+              "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria",
+              "title": "Stampede",
+              "subtitle": "Titan",
+              "author": "Path of Evening",
+              "authorUrl": "https://www.youtube.com/@PathofEvening",
+              "video": "tSe3L28ZBog",
+              "url": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-2",
+              "title": "Spark Comet",
+              "subtitle": "Stormweaver",
+              "author": "Anime Princess",
+              "authorUrl": "https://www.youtube.com/@anime.princess",
+              "video": "08EkW9JsQ5w",
+              "url": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-5",
+              "title": "Minion Commander",
+              "subtitle": "Infernalist",
+              "author": "Mynriath",
+              "authorUrl": "https://www.youtube.com/@Mynriath",
+              "video": "IqjudKet6FA",
+              "url": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-6",
+              "title": "Ancestral Warrior Totem",
+              "subtitle": "Shaman",
+              "author": "POEGuy",
+              "authorUrl": "https://www.youtube.com/@poeguy007",
+              "video": "H1bgAWi3qqo",
+              "url": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide",
+              "urlLabel": "PoE Vault",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria",
+              "title": "Viper Strike",
+              "subtitle": "Infiltrator - GUIA EM DESENVOLVIMENTO",
+              "author": "Peuget2",
+              "authorUrl": "https://www.youtube.com/@Peuget2",
+              "video": "Pkcoj_zj3dY",
+              "url": "https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria",
+              "title": "Cyclone",
+              "subtitle": "Duelist - GUIA EM DESENVOLVIMENTO",
+              "author": "Ronarray",
+              "authorUrl": "https://www.youtube.com/@ronarray",
+              "video": "no-cyuiXpPU",
+              "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-4",
+              "title": "Poisonburst Arrow",
+              "subtitle": "Acolyte of Chayula",
+              "author": "Goratha",
+              "authorUrl": "https://www.youtube.com/@Goratha",
+              "video": "NqopSENIwiQ",
+              "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide",
+              "urlLabel": "Maxroll",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-3",
+              "title": "Void Trap (?)",
+              "subtitle": "Infiltrator",
+              "author": "Fubgun",
+              "authorUrl": "https://www.youtube.com/@Fubgun",
+              "video": "B0ZDPKvdfjo",
+              "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide",
+              "urlLabel": "PoB",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-4",
+              "title": "Lightning Spear",
+              "subtitle": "Amazon",
+              "author": "Crouching Tuna",
+              "authorUrl": "https://www.youtube.com/@CrouchingTuna",
+              "video": "tvTnTHMBb9E",
+              "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
+              "urlLabel": "Maxroll",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            }
+          ],
+          "id": "builds"
+        }
+      ]
     },
     {
       "id": "hellclock",
