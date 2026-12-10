@@ -1495,6 +1495,18 @@ window.MAVADO = {
               "urlLabel": "Mobalytics",
               "badge": "LEAGUE STARTER",
               "links": []
+            },
+            {
+              "category": "categoria-4",
+              "title": "Lightning Arrow",
+              "subtitle": "Deadeye",
+              "author": "Fubgun",
+              "authorUrl": "https://www.youtube.com/@Fubgun",
+              "video": "isK6eCuvIgc",
+              "url": "https://mobalytics.gg/poe-2/builds/lightning-arrow-farmer-fubgun",
+              "urlLabel": "MOBALYTICS",
+              "badge": "LEAGUE STARTER",
+              "links": []
             }
           ],
           "id": "builds"
