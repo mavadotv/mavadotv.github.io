@@ -1076,7 +1076,8 @@ window.MAVADO = {
               "subtitle": "",
               "badge": ""
             }
-          ]
+          ],
+          "cta": {}
         },
         {
           "id": "craft",
@@ -1497,6 +1498,71 @@ window.MAVADO = {
             }
           ],
           "id": "builds"
+        },
+        {
+          "type": "cards",
+          "style": "thumb",
+          "title": "Utilitários",
+          "intro": "Programas, overlays e sites que deixam a sua liga mais fácil.",
+          "tileText": "",
+          "icon": "assets/img/uploads/utilitarios-icon-21b7ab.webp",
+          "items": [
+            {
+              "title": "Filterblade",
+              "subtitle": "",
+              "tag": "Filters",
+              "badge": "",
+              "url": "https://www.filterblade.xyz/?game=Poe2",
+              "desc": "Crie e gerenciar seus filtros",
+              "img": "assets/img/uploads/filterblade-logo-231f21.webp"
+            },
+            {
+              "title": "Exiled Exchange 2",
+              "subtitle": "",
+              "tag": "PriceCheck",
+              "badge": "",
+              "url": "https://kvan7.github.io/Exiled-Exchange-2/",
+              "desc": "Ferramenta de PriceCheck para conferir o preço dos itens",
+              "img": "assets/img/uploads/exiledexchange2-logo-ac9e76.webp"
+            },
+            {
+              "title": "Path of Building",
+              "subtitle": "",
+              "tag": "Planner",
+              "badge": "",
+              "url": "https://pathofbuilding.community/",
+              "desc": "Crie e gerencie suas builds e verifique seus upgrades",
+              "img": "assets/img/uploads/pob-logo-ecad6b.webp"
+            },
+            {
+              "title": "POE2DB",
+              "subtitle": "",
+              "tag": "DATABASE",
+              "badge": "",
+              "url": "https://poe2db.tw/",
+              "desc": "Um database completo sobre todos os itens e modificadores existentes no Path of Exile 2",
+              "img": "assets/img/uploads/poe2db-logo-61bad4.webp"
+            },
+            {
+              "title": "Craft of Exile 2",
+              "subtitle": "",
+              "tag": "CRAFT",
+              "badge": "",
+              "url": "https://beta.craftofexile.com/?game=poe2",
+              "desc": "Ferramenta para testar seus crafts antes de levar para o jogo e reduzir seus custos de craft",
+              "img": "assets/img/uploads/craftofexile-logo2-31f982.webp"
+            }
+          ],
+          "cta": {
+            "show": false,
+            "eyebrow": "",
+            "title": "",
+            "desc": "",
+            "video": "",
+            "url": "",
+            "buttonLabel": "Assistir"
+          },
+          "id": "links"
         }
       ]
     },
