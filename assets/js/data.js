@@ -1273,7 +1273,7 @@ window.MAVADO = {
           "type": "builds",
           "title": "Builds",
           "intro": "League starters e builds de endgame dos melhores criadores de conteúdo.",
-          "tileText": "Build do Mavado + builds por arquétipo.",
+          "tileText": "",
           "icon": "assets/img/uploads/builds-icon-1c7a63.webp",
           "featured": {
             "show": true,
