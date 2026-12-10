@@ -1278,9 +1278,9 @@ window.MAVADO = {
           "featured": {
             "show": true,
             "eyebrow": "Build do Mavado",
-            "title": "Stormblast+StormBlast - Mercenary (Leveling)",
+            "title": "Stormblast+StormBlast - Deadeye (Leveling)",
             "subtitle": "A build atual do seu streamer favorito.",
-            "url": "https://mobalytics.gg/poe-2/builds/bigdaddys-auto-shock-witchhunter",
+            "url": "https://mobalytics.gg/poe-2/builds/big-daddy-deadeye-crossbow-levelling",
             "urlLabel": "Mobalytics"
           },
           "categories": [
