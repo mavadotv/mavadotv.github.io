@@ -1446,6 +1446,30 @@ window.MAVADO = {
               "urlLabel": "Maxroll",
               "badge": "LEAGUE STARTER",
               "links": []
+            },
+            {
+              "category": "categoria",
+              "title": "Rampage Bear",
+              "subtitle": "Shaman",
+              "author": "Ronarray",
+              "authorUrl": "https://www.youtube.com/@ronarray",
+              "video": "DFf4ffwOILY",
+              "url": "https://mobalytics.gg/poe-2/builds/bear-druid-build-league-starter-to-endgame",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria",
+              "title": "Shield Wall",
+              "subtitle": "Smith of Kitava",
+              "author": "LexD",
+              "authorUrl": "https://www.youtube.com/@lexdtv",
+              "video": "gk1DrbP_MYw",
+              "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
             }
           ],
           "id": "builds"
