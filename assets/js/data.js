@@ -1470,6 +1470,30 @@ window.MAVADO = {
               "urlLabel": "Mobalytics",
               "badge": "LEAGUE STARTER",
               "links": []
+            },
+            {
+              "category": "categoria-2",
+              "title": "Plants",
+              "subtitle": "Abyssal Lich",
+              "author": "DEADRABB1T",
+              "authorUrl": "https://www.youtube.com/@DEADR4BB1T",
+              "video": "88muNGdg6OU",
+              "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
+            },
+            {
+              "category": "categoria-4",
+              "title": "Ice Shot",
+              "subtitle": "Deadeye",
+              "author": "Fubgun",
+              "authorUrl": "https://www.youtube.com/@Fubgun",
+              "video": "OBQQ1RGUwNs",
+              "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+              "urlLabel": "Mobalytics",
+              "badge": "LEAGUE STARTER",
+              "links": []
             }
           ],
           "id": "builds"
