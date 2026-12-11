@@ -293,7 +293,8 @@ main { min-height: 70vh; outline: none; }
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 .feature__badge svg { width: 40px; height: 40px; }
-.feature h3 { font-size: clamp(24px, 3vw, 34px); text-transform: uppercase; margin: 8px 0 6px; }
+.feature h3 { font-size: clamp(24px, 3vw, 34px); text-transform: uppercase; margin: 8px 0 6px; overflow-wrap: anywhere; }
+.feature > div { min-width: 0; }
 .feature p { color: var(--muted); }
 .feature__actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
@@ -588,9 +589,9 @@ main { min-height: 70vh; outline: none; }
   .strats, .list-grid, .builds { grid-template-columns: 1fr; }
   .filter-input { min-width: 0; width: 100%; }
   .toolbar { flex-direction: column; align-items: stretch; }
-  .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter) 4px; scrollbar-width: none; }
-  .chips::-webkit-scrollbar { display: none; }
-  .chip { flex-shrink: 0; }
+  .chips { flex-wrap: wrap; gap: 6px; }
+  .chip { height: 34px; padding-right: 10px; font-size: 12px; letter-spacing: 0.05em; }
+  .chip__img { width: 22px; height: 22px; }
   .hero__cta .btn { flex: 1; }
   .search__results .r-type { width: 64px; }
   .spec { grid-template-columns: 64px 1fr; }

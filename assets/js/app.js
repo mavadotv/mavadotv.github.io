@@ -29,6 +29,8 @@
   const domain = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
   const norm = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const pad = (n) => String(n).padStart(2, "0");
+  // Permite quebrar títulos longos depois de "+" e "/" (ex.: Shockburst+Stormblast)
+  const breakable = (s) => esc(s).replace(/([+/])/g, "$1<wbr>");
   const list = (a) => (Array.isArray(a) ? a : []);
   const ext = (href, label, cls = "btn btn--sm btn--ghost") =>
     href ? `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>` : "";
@@ -183,7 +185,7 @@
         <div class="feature__avatar">${img(C.avatar, C.name)}<span>${I.crown}</span></div>
         <div>
           ${f.eyebrow ? `<span class="eyebrow">${esc(f.eyebrow)}</span>` : ""}
-          <h3>${esc(f.title)}</h3>
+          <h3>${breakable(f.title)}</h3>
           ${f.subtitle ? `<p>${esc(f.subtitle)}</p>` : ""}
         </div>
         <div class="feature__actions">
@@ -256,7 +258,7 @@
       <div class="build__body">
         ${cat && cat.img ? img(cat.img, cat.label, "build__medal") : ""}
         ${b.subtitle ? `<span class="build__asc">${esc(b.subtitle)}</span>` : ""}
-        <h3>${esc(b.title)}</h3>
+        <h3>${breakable(b.title)}</h3>
         ${b.author ? `<span class="build__by">por ${b.authorUrl ? `<a href="${esc(b.authorUrl)}" target="_blank" rel="noopener">${esc(b.author)}</a>` : esc(b.author)}</span>` : ""}
         ${links.length ? `<div class="pob-list">${links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>` : ""}
         <div class="build__actions">
