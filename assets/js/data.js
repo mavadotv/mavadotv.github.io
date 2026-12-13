@@ -27,9 +27,9 @@ window.MAVADO = {
     "highlight": "Exilado",
     "lead": "O hub do Mavado_TV: builds de criadores de conteúdo, Atlas para o seu starter e endgame, série completa de craft e as ferramentas de QoL que fazem diferença na liga.",
     "ctaLabel": "Ver builds",
-    "ctaRoute": "poe1/builds",
+    "ctaRoute": "poe2/builds",
     "featured": {
-      "show": true,
+      "show": false,
       "eyebrow": "Build do Mavado · PoE 1",
       "title": "Reap of Butchery",
       "subtitle": "Elementalist — a build que o seu streamer favorito está jogando agora.",
@@ -37,12 +37,7 @@ window.MAVADO = {
       "urlLabel": "Abrir PoB",
       "route": "poe1/builds"
     },
-    "shortcuts": [
-      "poe1/atlas",
-      "poe1/craft",
-      "poe1/genesis",
-      "d4/builds"
-    ],
+    "shortcuts": [],
     "aboutTitle": "Ensinar e aprender junto"
   },
   "channel": {
@@ -1278,9 +1273,9 @@ window.MAVADO = {
           "featured": {
             "show": true,
             "eyebrow": "Build do Mavado",
-            "title": "Shockburst+StormBlast - Deadeye (Leveling)",
+            "title": "Incendiary - Gemling Legionnaire",
             "subtitle": "A build atual do seu streamer favorito.",
-            "url": "https://mobalytics.gg/poe-2/builds/big-daddy-deadeye-crossbow-levelling",
+            "url": "https://mobalytics.gg/poe-2/profile/josiahyeet/builds/1-0-incendiary-gemling-cheapest-and-strongest-starter-ever",
             "urlLabel": "Mobalytics"
           },
           "categories": [
