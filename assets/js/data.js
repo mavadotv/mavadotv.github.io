@@ -1538,6 +1538,15 @@ window.MAVADO = {
               "img": "assets/img/uploads/exiledexchange2-logo-ac9e76.webp"
             },
             {
+              "title": "POE Overlay 2",
+              "subtitle": "",
+              "tag": "",
+              "badge": "",
+              "url": "https://www.poeoverlay.com/download/poe-overlay-ii",
+              "desc": "Ferramenta de PriceCheck para conferir o preço dos itens",
+              "img": "assets/img/uploads/logo-614309.webp"
+            },
+            {
               "title": "Path of Building",
               "subtitle": "",
               "tag": "Planner",
