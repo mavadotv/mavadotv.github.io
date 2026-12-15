@@ -27,7 +27,7 @@ window.MAVADO = {
     "highlight": "Exilado",
     "lead": "O hub do Mavado_TV: builds de criadores de conteúdo, Atlas para o seu starter e endgame, série completa de craft e as ferramentas de QoL que fazem diferença na liga.",
     "ctaLabel": "Ver builds",
-    "ctaRoute": "poe2/builds",
+    "ctaRoute": "",
     "featured": {
       "show": false,
       "eyebrow": "Build do Mavado · PoE 1",
