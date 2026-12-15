@@ -150,7 +150,7 @@ window.MAVADO = {
       "about": "Conteúdo para ajudar no seu progresso durante a liga: builds de criadores de conteúdo, Atlas para starter e endgame e ferramentas de QoL.",
       "sections": [
         {
-          "id": "builds",
+          "id": "builds1",
           "type": "builds",
           "title": "Builds",
           "icon": "assets/img/poe1/hub/builds.webp",
@@ -692,7 +692,7 @@ window.MAVADO = {
           ]
         },
         {
-          "id": "atlas",
+          "id": "atlas1",
           "type": "phases",
           "title": "Atlas",
           "icon": "assets/img/poe1/hub/atlas.webp",
@@ -973,7 +973,7 @@ window.MAVADO = {
           ]
         },
         {
-          "id": "utilitarios",
+          "id": "utilitarios1",
           "type": "cards",
           "style": "thumb",
           "title": "Utilitários",
@@ -1504,7 +1504,7 @@ window.MAVADO = {
               "links": []
             }
           ],
-          "id": "builds"
+          "id": "builds2"
         },
         {
           "type": "cards",
@@ -1578,7 +1578,39 @@ window.MAVADO = {
             "url": "",
             "buttonLabel": "Assistir"
           },
-          "id": "utilitarios"
+          "id": "utilitarios2"
+        },
+        {
+          "type": "phases",
+          "title": "Atlas",
+          "intro": "Trees e estratégias de farm — do primeiro mapa ao farm de divines.",
+          "tileText": "",
+          "icon": "assets/img/uploads/atlas-icon-207152.webp",
+          "tagsLabel": "Threads",
+          "phases": [
+            {
+              "id": "inicio",
+              "label": "Seus Atlas em um único lugar",
+              "subtitle": "",
+              "img": "",
+              "intro": "",
+              "items": [
+                {
+                  "title": "Atlas Completo",
+                  "url": "https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats",
+                  "urlLabel": "Mobalytics",
+                  "map": "",
+                  "tags": [],
+                  "notes": "",
+                  "creditName": "Fubgun",
+                  "creditUrl": "https://mobalytics.gg/poe-2/profile/fubgun/",
+                  "extraLabel": "",
+                  "extraUrl": ""
+                }
+              ]
+            }
+          ],
+          "id": "atlas2"
         }
       ]
     },
