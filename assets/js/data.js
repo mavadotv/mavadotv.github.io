@@ -1618,6 +1618,18 @@ window.MAVADO = {
                   "creditUrl": "https://mobalytics.gg/poe-2/profile/fubgun/",
                   "extraLabel": "",
                   "extraUrl": ""
+                },
+                {
+                  "title": "Abyss",
+                  "url": "https://mobalytics.gg/poe-2/profile/worthy-dragon-cu1oxe/atlas-trees/80349fcd-03ca-430e-b230-d0647539c5b4",
+                  "urlLabel": "Mobalytics",
+                  "map": "",
+                  "tags": [],
+                  "notes": "",
+                  "creditName": "Redvile",
+                  "creditUrl": "https://www.youtube.com/watch?v=WFi_nNA63wE",
+                  "extraLabel": "",
+                  "extraUrl": ""
                 }
               ]
             }
