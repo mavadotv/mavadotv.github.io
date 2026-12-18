@@ -1502,6 +1502,18 @@ window.MAVADO = {
               "urlLabel": "MOBALYTICS",
               "badge": "LEAGUE STARTER",
               "links": []
+            },
+            {
+              "category": "categoria-2",
+              "title": "Demon Magus",
+              "subtitle": "Infernalist",
+              "author": "Neemeses",
+              "authorUrl": "https://www.youtube.com/@NeemesesTV",
+              "video": "r21mbKSnGm4",
+              "url": "https://poe.ninja/poe2/profile/neemeses-4056/conquerorsofwraeclast/character/VeryMagus",
+              "urlLabel": "PoE NInja",
+              "badge": "",
+              "links": []
             }
           ],
           "id": "builds2"
